@@ -3,40 +3,40 @@ Using bundled DotNet SDK version: 10.0 win-x64
 Starting AutomationTool...
 Parsing command line: BuildPlugin -Plugin=B:\Projects\XVisionDemo\Plugins\XVision\XVision.uplugin -Package=B:\Projects\XVisionDemo\Builds\XVision -Rocket -2019
 Initializing script modules...
-Total script module initialization time: 0.18 s.
+Total script module initialization time: 0.20 s.
 Using B:\VisualStudio\Community\MSBuild\Current\Bin\MSBuild.exe
 Executing commands...
-Copying 162 file(s) using max 64 thread(s)
+Copying 173 file(s) using max 64 thread(s)
 Reading plugin from B:\Projects\XVisionDemo\Builds\XVision\HostProject\Plugins\XVision\XVision.uplugin...
 Building plugin for host platforms: Win64
-Running: B:\UnrealEngine\UE_5.8\Engine\Binaries\ThirdParty\DotNet\10.0\win-x64\dotnet.exe "B:\UnrealEngine\UE_5.8\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" UnrealEditor Win64 Development -Project="B:\Projects\XVisionDemo\Builds\XVision\HostProject\HostProject.uproject" -plugin="B:\Projects\XVisionDemo\Builds\XVision\HostProject\Plugins\XVision\XVision.uplugin" -noubtmakefiles -manifest="B:\Projects\XVisionDemo\Builds\XVision\HostProject\Saved\Manifest-UnrealEditor-Win64-Development.xml" -nohotreload -log="C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.8\UBA-UnrealEditor-Win64-Development.txt"
-Log file: C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.8\UBA-UnrealEditor-Win64-Development.txt
-HostProject.uproject is has no code, but is being treated as a code-based project for platforms Android, IOS, Linux, Mac, TVOS, Win64 because: GameplayInsights plugin is disabled. Creating temporary .Target.cs files.
+Running: B:\UnrealEngine\UE_5.9\Engine\Binaries\ThirdParty\DotNet\10.0\win-x64\dotnet.exe "B:\UnrealEngine\UE_5.9\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" UnrealEditor Win64 Development -Project="B:\Projects\XVisionDemo\Builds\XVision\HostProject\HostProject.uproject" -plugin="B:\Projects\XVisionDemo\Builds\XVision\HostProject\Plugins\XVision\XVision.uplugin" -noubtmakefiles -manifest="B:\Projects\XVisionDemo\Builds\XVision\HostProject\Saved\Manifest-UnrealEditor-Win64-Development.xml" -nohotreload -log="C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.9\UBA-UnrealEditor-Win64-Development.txt"
+Log file: C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.9\UBA-UnrealEditor-Win64-Development.txt
 Determining max actions to execute in parallel (8 physical cores, 16 logical cores)
   Executing up to 8 processes, one per physical core
 UbaServer - Listening on 0.0.0.0:1345
 Creating makefile for UnrealEditor (no existing makefile)
+Warning: Plugin 'Fab' does not list plugin 'ToolsetRegistry' as a dependency, but module 'FabToolset' depends on module 'ToolsetRegistry'.
 UHT compiled-in object format Default
 Writing manifest to B:\Projects\XVisionDemo\Builds\XVision\HostProject\Saved\Manifest-UnrealEditor-Win64-Development.xml
 Building UnrealEditor...
 ===== Toolchain Information =====
-Using ISPC compiler (B:\UnrealEngine\UE_5.8\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+Using ISPC compiler (B:\UnrealEngine\UE_5.9\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
   Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2)
-Using Visual Studio 14.44.35228 toolchain (B:\VisualStudio\Community\VC\Tools\MSVC\14.44.35207) and Windows 10.0.22621.0 SDK (C:\Program Files (x86)\Windows Kits\10).
-[Adaptive Build] Excluded from XVision unity file: XVision.cpp, XVisionEye.cpp, XVisionFunctionLibrary.cpp, XVisionProcessor.cpp, XVisionTargetInterface.cpp
+Using Visual Studio 14.44.35230 toolchain (B:\VisualStudio\Community\VC\Tools\MSVC\14.44.35207) and Windows 10.0.26100.0 SDK (C:\Program Files (x86)\Windows Kits\10).
 [Adaptive Build] Excluded from XVisionEditor unity file: XVisionEditor.cpp, XVisionVisualizer.cpp
-=================================
+[Adaptive Build] Excluded from XVision unity file: XVision.cpp, XVisionEye.cpp, XVisionFunctionLibrary.cpp, XVisionProcessor.cpp, XVisionTargetInterface.cpp
+===== End Toolchain Information =====
 Using Unreal Build Accelerator local executor to run 17 action(s)
   CPU 8 physical cores, 16 logical cores
-  Memory 63.91 GB physical, 28.27 GB/67.91 GB committed
+  Memory 63.91 GB physical, 25.28 GB/67.91 GB committed
   UBA Storage capacity 40 GB
 [1/17] Compile Resource [x64] Default.rc2
 [2/17] Compile Resource [x64] Default.rc2
 [3/17] Compile [x64] SharedPCH.UnrealEd.Cpp20.cpp
-[4/17] Compile [x64] XVision.cpp
-[5/17] Compile [x64] Module.XVisionEditor.cpp
-[6/17] Compile [x64] XVisionTargetInterface.cpp
-[7/17] Compile [x64] XVisionFunctionLibrary.cpp
+[4/17] Compile [x64] XVisionFunctionLibrary.cpp
+[5/17] Compile [x64] XVisionTargetInterface.cpp
+[6/17] Compile [x64] XVision.cpp
+[7/17] Compile [x64] Module.XVisionEditor.cpp
 [8/17] Compile [x64] XVisionEditor.cpp
 [9/17] Compile [x64] XVisionEye.cpp
 [10/17] Compile [x64] Module.XVision.cpp
@@ -48,16 +48,15 @@ Using Unreal Build Accelerator local executor to run 17 action(s)
 [16/17] Link [x64] UnrealEditor-XVisionEditor.dll
 [17/17] WriteMetadata UnrealEditor.target [NoUba]
 
-Total time in Unreal Build Accelerator local executor: 45.57 seconds
-Output binary: B:\UnrealEngine\UE_5.8\Engine\Binaries\Win64\UnrealEditor.exe
+Total time in Unreal Build Accelerator local executor: 43.26 seconds
+Output binary: B:\UnrealEngine\UE_5.9\Engine\Binaries\Win64\UnrealEditor.exe
 
 Result: Succeeded
-Total execution time: 54.46 seconds
-Trace written to file C:\Users\dexie\AppData\Local\UnrealBuildTool\Trace.uba with size 13.2kb
-Took 54,91s to run dotnet.exe, ExitCode=0
+Trace written to file C:\Users\dexie\AppData\Local\UnrealBuildTool\Trace.uba with size 17.8kb
+Took 53,72s to run dotnet.exe, ExitCode=0
 Building plugin for target platforms: Win64
-Running: B:\UnrealEngine\UE_5.8\Engine\Binaries\ThirdParty\DotNet\10.0\win-x64\dotnet.exe "B:\UnrealEngine\UE_5.8\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" UnrealGame Win64 Development -Project="B:\Projects\XVisionDemo\Builds\XVision\HostProject\HostProject.uproject" -plugin="B:\Projects\XVisionDemo\Builds\XVision\HostProject\Plugins\XVision\XVision.uplugin" -noubtmakefiles -manifest="B:\Projects\XVisionDemo\Builds\XVision\HostProject\Saved\Manifest-UnrealGame-Win64-Development.xml" -nohotreload -log="C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.8\UBA-UnrealGame-Win64-Development.txt"
-Log file: C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.8\UBA-UnrealGame-Win64-Development.txt
+Running: B:\UnrealEngine\UE_5.9\Engine\Binaries\ThirdParty\DotNet\10.0\win-x64\dotnet.exe "B:\UnrealEngine\UE_5.9\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" UnrealGame Win64 Development -Project="B:\Projects\XVisionDemo\Builds\XVision\HostProject\HostProject.uproject" -plugin="B:\Projects\XVisionDemo\Builds\XVision\HostProject\Plugins\XVision\XVision.uplugin" -noubtmakefiles -manifest="B:\Projects\XVisionDemo\Builds\XVision\HostProject\Saved\Manifest-UnrealGame-Win64-Development.xml" -nohotreload -log="C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.9\UBA-UnrealGame-Win64-Development.txt"
+Log file: C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.9\UBA-UnrealGame-Win64-Development.txt
 Determining max actions to execute in parallel (8 physical cores, 16 logical cores)
   Executing up to 8 processes, one per physical core
 UbaServer - Listening on 0.0.0.0:1345
@@ -66,31 +65,30 @@ UHT compiled-in object format Default
 Writing manifest to B:\Projects\XVisionDemo\Builds\XVision\HostProject\Saved\Manifest-UnrealGame-Win64-Development.xml
 Building UnrealGame...
 ===== Toolchain Information =====
-Using ISPC compiler (B:\UnrealEngine\UE_5.8\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+Using ISPC compiler (B:\UnrealEngine\UE_5.9\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
   Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2)
-Using Visual Studio 14.44.35228 toolchain (B:\VisualStudio\Community\VC\Tools\MSVC\14.44.35207) and Windows 10.0.22621.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+Using Visual Studio 14.44.35230 toolchain (B:\VisualStudio\Community\VC\Tools\MSVC\14.44.35207) and Windows 10.0.26100.0 SDK (C:\Program Files (x86)\Windows Kits\10).
 [Adaptive Build] Excluded from XVision unity file: XVision.cpp, XVisionEye.cpp, XVisionFunctionLibrary.cpp, XVisionProcessor.cpp, XVisionTargetInterface.cpp
-=================================
+===== End Toolchain Information =====
 Using Unreal Build Accelerator local executor to run 6 action(s)
   CPU 8 physical cores, 16 logical cores
-  Memory 63.91 GB physical, 29.76 GB/67.91 GB committed
+  Memory 63.91 GB physical, 24.96 GB/67.91 GB committed
   UBA Storage capacity 40 GB
 [1/6] Compile [x64] XVision.cpp
-[2/6] Compile [x64] XVisionFunctionLibrary.cpp
-[3/6] Compile [x64] XVisionTargetInterface.cpp
+[2/6] Compile [x64] XVisionTargetInterface.cpp
+[3/6] Compile [x64] XVisionFunctionLibrary.cpp
 [4/6] Compile [x64] Module.XVision.cpp
 [5/6] Compile [x64] XVisionEye.cpp
 [6/6] Compile [x64] XVisionProcessor.cpp
 
-Total time in Unreal Build Accelerator local executor: 10.69 seconds
-Output binary: B:\UnrealEngine\UE_5.8\Engine\Binaries\Win64\UnrealGame.exe
+Total time in Unreal Build Accelerator local executor: 10.02 seconds
+Output binary: B:\UnrealEngine\UE_5.9\Engine\Binaries\Win64\UnrealGame.exe
 
 Result: Succeeded
-Total execution time: 14.03 seconds
-Trace written to file C:\Users\dexie\AppData\Local\UnrealBuildTool\Trace.uba with size 6.8kb
-Took 14,29s to run dotnet.exe, ExitCode=0
-Running: B:\UnrealEngine\UE_5.8\Engine\Binaries\ThirdParty\DotNet\10.0\win-x64\dotnet.exe "B:\UnrealEngine\UE_5.8\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" UnrealGame Win64 Shipping -Project="B:\Projects\XVisionDemo\Builds\XVision\HostProject\HostProject.uproject" -plugin="B:\Projects\XVisionDemo\Builds\XVision\HostProject\Plugins\XVision\XVision.uplugin" -noubtmakefiles -manifest="B:\Projects\XVisionDemo\Builds\XVision\HostProject\Saved\Manifest-UnrealGame-Win64-Shipping.xml" -nohotreload -log="C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.8\UBA-UnrealGame-Win64-Shipping.txt"
-Log file: C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.8\UBA-UnrealGame-Win64-Shipping.txt
+Trace written to file C:\Users\dexie\AppData\Local\UnrealBuildTool\Trace.uba with size 9.9kb
+Took 14,28s to run dotnet.exe, ExitCode=0
+Running: B:\UnrealEngine\UE_5.9\Engine\Binaries\ThirdParty\DotNet\10.0\win-x64\dotnet.exe "B:\UnrealEngine\UE_5.9\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" UnrealGame Win64 Shipping -Project="B:\Projects\XVisionDemo\Builds\XVision\HostProject\HostProject.uproject" -plugin="B:\Projects\XVisionDemo\Builds\XVision\HostProject\Plugins\XVision\XVision.uplugin" -noubtmakefiles -manifest="B:\Projects\XVisionDemo\Builds\XVision\HostProject\Saved\Manifest-UnrealGame-Win64-Shipping.xml" -nohotreload -log="C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.9\UBA-UnrealGame-Win64-Shipping.txt"
+Log file: C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.9\UBA-UnrealGame-Win64-Shipping.txt
 Determining max actions to execute in parallel (8 physical cores, 16 logical cores)
   Executing up to 8 processes, one per physical core
 UbaServer - Listening on 0.0.0.0:1345
@@ -98,14 +96,14 @@ Creating makefile for UnrealGame (no existing makefile)
 Writing manifest to B:\Projects\XVisionDemo\Builds\XVision\HostProject\Saved\Manifest-UnrealGame-Win64-Shipping.xml
 Building UnrealGame...
 ===== Toolchain Information =====
-Using ISPC compiler (B:\UnrealEngine\UE_5.8\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+Using ISPC compiler (B:\UnrealEngine\UE_5.9\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
   Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2)
-Using Visual Studio 14.44.35228 toolchain (B:\VisualStudio\Community\VC\Tools\MSVC\14.44.35207) and Windows 10.0.22621.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+Using Visual Studio 14.44.35230 toolchain (B:\VisualStudio\Community\VC\Tools\MSVC\14.44.35207) and Windows 10.0.26100.0 SDK (C:\Program Files (x86)\Windows Kits\10).
 [Adaptive Build] Excluded from XVision unity file: XVision.cpp, XVisionEye.cpp, XVisionFunctionLibrary.cpp, XVisionProcessor.cpp, XVisionTargetInterface.cpp
-=================================
+===== End Toolchain Information =====
 Using Unreal Build Accelerator local executor to run 6 action(s)
   CPU 8 physical cores, 16 logical cores
-  Memory 63.91 GB physical, 34.64 GB/67.91 GB committed
+  Memory 63.91 GB physical, 24.57 GB/67.91 GB committed
   UBA Storage capacity 40 GB
 [1/6] Compile [x64] XVision.cpp
 [2/6] Compile [x64] XVisionFunctionLibrary.cpp
@@ -114,15 +112,14 @@ Using Unreal Build Accelerator local executor to run 6 action(s)
 [5/6] Compile [x64] XVisionEye.cpp
 [6/6] Compile [x64] XVisionProcessor.cpp
 
-Total time in Unreal Build Accelerator local executor: 9.33 seconds
-Output binary: B:\UnrealEngine\UE_5.8\Engine\Binaries\Win64\UnrealGame-Win64-Shipping.exe
+Total time in Unreal Build Accelerator local executor: 8.49 seconds
+Output binary: B:\UnrealEngine\UE_5.9\Engine\Binaries\Win64\UnrealGame-Win64-Shipping.exe
 
 Result: Succeeded
-Total execution time: 11.16 seconds
-Trace written to file C:\Users\dexie\AppData\Local\UnrealBuildTool\Trace.uba with size 6.5kb
-Took 11,36s to run dotnet.exe, ExitCode=0
+Trace written to file C:\Users\dexie\AppData\Local\UnrealBuildTool\Trace.uba with size 9.4kb
+Took 10,90s to run dotnet.exe, ExitCode=0
 Reading filter rules from B:\Projects\XVisionDemo\Builds\XVision\HostProject\Plugins\XVision\Config\FilterPlugin.ini
 Loading FilterPluginWin64.ini
 BUILD SUCCESSFUL
-AutomationTool executed for 0h 1m 21s
+AutomationTool executed for 0h 1m 19s
 AutomationTool exiting with ExitCode=0 (Success)
